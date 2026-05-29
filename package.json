@@ -1,0 +1,36 @@
+{
+  "name": "xperia-play-archive-demo",
+  "version": "1.0.0",
+  "description": "XPERIA PLAY ARCHIVE - a demoscene preservation tribute",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prep": "node scripts/manifest.mjs && node scripts/make-icon.mjs",
+    "dev": "npm run prep && vite",
+    "build:web": "npm run prep && tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "build": "tauri build",
+    "build:portable": "tauri build --no-bundle",
+    "preview": "vite preview",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "keywords": [
+    "demoscene",
+    "xperia-play",
+    "preservation",
+    "chiptune"
+  ],
+  "author": "scene tribute",
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.2",
+    "@types/node": "^25.9.1",
+    "puppeteer-core": "^25.1.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14"
+  },
+  "dependencies": {
+    "chiptune3": "^0.8.7"
+  }
+}

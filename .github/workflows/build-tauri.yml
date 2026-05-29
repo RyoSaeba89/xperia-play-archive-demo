@@ -1,0 +1,59 @@
+name: build-tauri
+
+# Builds the native (Rust/Tauri) Windows exe in the cloud, where the Rust + MSVC
+# + WebView2 toolchain exists.
+#   - Run manually from the Actions tab (workflow_dispatch) to get build artifacts.
+#   - Push a v* tag to also publish a GitHub Release with the exe + installer.
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build Tauri app (web bundle built via beforeBuildCommand)
+        run: npm run build
+
+      - name: Collect artifacts
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force out | Out-Null
+          Copy-Item src-tauri/target/release/XperiaPlayArchive.exe out/ -ErrorAction SilentlyContinue
+          Get-ChildItem src-tauri/target/release/bundle/nsis/*-setup.exe -ErrorAction SilentlyContinue |
+            ForEach-Object { Copy-Item $_.FullName out/ }
+          Get-ChildItem out
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: XperiaPlayArchive-windows
+          path: out/*
+          if-no-files-found: error
+
+      - name: Publish release (on tag)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: out/*
+          generate_release_notes: true

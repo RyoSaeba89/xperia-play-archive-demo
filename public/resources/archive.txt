@@ -1,0 +1,1245 @@
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%#####*****+++++===========-==-=============++++*****#####%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@@@@@@@@*-   .............................................................................                                              .  :=%@@@@@@@@
+@@@@@@#.:   -...............................................................................                                                  .@@@@@@@
+@@@@@*=-.   ................................................................................                                                 := @@@@@@
+@@@@@==:   :...........:-------------------------::::::::-====::::::::::::::-=---:::::::::::::::::-------------====-==---------------.       .= *@@@@@
+@@@@%--.  :...........:-=+#+=========+==========----=----+#***---::----------++=+---------------==========++++++++++++++++++++**#%#++:        :=-@@@@@
+@@@@.+:    ...........:=+@#@+++========+=============++++*###+=--------------**+*+-=======--===++*+==++++*##*+**+++**##***+-:-@%@@%+:     .   .+.@@@@@
+@@@%+-.   ............:==+++++++++=+=%*##======-========++++++++++++++++++++++####*##+======-==++=+*+++++********#*#***+. ..-%%#*##%%-   :-    --:@@@@
+@@@*+:.  -............:==+++++++++++###*=**##*-=========*@#+++++++++++++++++++#%%%%%%+---==+=-=+++*++****###***+#%**##=#-::.++#%#%#@#-   :#.   :+ %@@@
+@@@.=.    ............:==++++++++++++++**+%#%=++===+++==%@@@#=====+=++==++=+++#%%##*+=====++++-+++++***+****##*+*##+%++**::.-----:::.    .#-   .=-#@@@
+@@#=-.  ..............:==+++++++++++++++++++-++++++++==+@@@@#=+=====+++**#*@@=*@@#@+*=+++++++++-=++++=+- ..:*#::#@@#::.  .::#####****:  = %*    -+:@@@
+@@=*:.   .............:==++++++++++++++++++-+++++++++-++@@@%+=+++===++++++*=+=+#@%@#+-++++++*#**+*+==-.-.-:-##%*#-++-:.....:########*:.-  ##    :+.@@@
+@@+=:   :.............:=++++++++++++++++++-=++++++++=++*@@@%-++++=--==++++****+*@%#@+==++=-:*@@%%#%*==.:-:-*#*#*+++--:.....-#######**:    *%.   .+:+@@
+@@==.   ..............:==+**++=****++++++=++++++++++-++%@@%%=++++===+=+++++++=++@@%@#+-++=:=@@@@@@@*--:.-.:%##**-**--.. ...+####*--#*:    =%:   .=+=@@
+@%+-.  .........-:....-+=-:-:-::-==-=+++==+++#*=*+#*+**@@@%++#@%#=-*++**+++-+%++=@@%%++=+=:*@%+=+@@+===-===@@@@@=:::.......#####*#*#+.           -*:@@
+@-*:.  .........=#:...-++++*****:::-**++--=====++=#++**@@@%+@@@%-------+++:-=++=+%@*@++=+-+%@@@%%%*+--+=+=----=-:-::......:#####*+**:.     %#    :*:@@
+@.+:.   ........--:...-=-======++#****==++####*+*+--=+%@@%%+##%*-==-:--=+:-:-----#@@#%:--*#****+=+***+-*=---*-*-::::......=########*-.     ##    .+-@@
+@-=:    ........=.:...:-===:+*+:=*+++==##*%%%%%@@@=@@%@@@%#++=+*=-=-+--==:-.:--=-=@@#@==-=++**+=--#=++---:::+=+-::::......+########*+:     +#.   .+=*@
+%*=.    ........=-:...:--==----===--:--=----===--=++++++++++***+****###**+*#*++++++##*+==++==++++=======-======-----.....:+#####%%#*+:  -. -#:   .=+-@
+##-.    ........-.:...:----=+++++=+++****++++++********+-:-------+****+++**#*+===++++=+*%##**+==+++=+++++++===+===--......+********+=:     -%-   .=+.@
+##-.     ......:=+....:==++++++++++++***#****++***#####*-. .   .:***+++***##**++==+++++++=--=:-:.::--+*===-=*++=+++=:-=+**#########.=:     -#-   .-* @
+*#-.     .......-.....:=+*#*####***+++****#*####****#**####***+++++++*****#****++=++++..:+*==:...=-=+*#:.=+=-+#%#=--..*%#=#######*+-:.     .-.   .-* @
+#*-.     ......+:.....-+++*++******##########*#*#####%%###**#**++==+++*#%%######*******-    .---=:---=*#****##*#*+++=+***#%*++##****=.     -#-   .-* @
+#*-.    .......:=-....-+***###########*#####*#%@%%*******+***++++++-=**+--++****#####**###: .  ...  :-=:...:%%%%%%###***+=--=**#%%*+=.     -#-   .-* @
+#*-.    ........==-...=+*#####***#**##*#*#******#%@%%++*#%#++++++++::*++:::==******+=::....:-    %%=.     :====%%*#%%%%%%**%*+**+=---.     -#-   .-* @
+##-.   .........::....=+******#*****##%%%%%#***##**++#%@@%%%@%@@*+*:.==++:::=-= ....    .....:+=++%@@%*++++++====--=%%%*%%%%%%%%#*##+. . : -%-   .-* @
+##-.   .........=-....=+*#*********########*****+**++++++++++++****=.-:===+==--=: ............:-**++++++++**+*++========*%@#%#%%%%%%*:     =%:   .-* @
+##-.    ........-:....=+***#*#####****#*##***+**+++++++++++++******+=::-%%##*=:--+............:..*#%%*++**********+++=+======#%@#####:     +%.   .-*.@
+%#-.    .......::-....=**##############***+*****++++++++++*+*****+++==*#*##*##*+--+*:    .:+*#####%##%%@%##***++++***++++=++==-=--#%#-     ##    .=+:@
+@*=.   ........-::....=**#########**********++++++++++++++******++++*====+****####*=*%%#############*+##*####*+++++++*****++=======--.     ++   ..==*@
+@-+:.  :..............=+*####*#*********+++++++++++++++++******++++**+:===++###%%%%%%###*++=-:---:-:-=+*%%###**++++++++++*****++++===.    .%+   .:==@@
+@:*:.    .............=+*#####********++++++++++++++++++******++++***+:***#++===++++++=---===+*%%@@@@@@@%*###**+++++++++++++***+*+++=.    +%.   .:+-@@
+@%*:.   :.............=+**********+++++++++++++++++++++++****+++++****-::::*+*%%%%%%%%%%%%%%%@@@@@@@@@**+*###*+++++++++++++++******++:    *#    .-+=@@
+@@+-.   ..............=+********++++++++++++++++++++++++***+===++*#***: .::-+=++####*#######%%###*+=:.:-=+###*++==++++++++++++++++*++:    *+    .-*=@@
+@@*=.   ............ .=++***+++++++++++++++++++++++++*+***++++++**#***-...::--=+********+=-::..:-++:::::-=+++==========++++++++++++++:    #=   .:=++@@
+@@**:.  . .........   =++**++++++++++++++++++++++++++****++=+++*******-....:::--=======--::::#++--*::.  .--===-=======--=+++++++++++=:    *.   .:+:@@@
+@@*#:.   -.....       =++++++++++++++++++++++++++*******+=+++=#%%%%#**=: .....::::----:::::::=:..     .-==----==========--==++++++++=:    =    .-+:@@@
+@@@=-.   . ..         -=++++++++++++++++++++++++*******++++++*%@@%%***+   ......:..:...   .  .... ....::-====----=========-=====+++==:        ..=+#@@@
+@@@*+:.   :           -=++++++++++++++++++++++++++****++++++*%@%%%#**++-.::::::::: .. ... .....::::::::::-=====--===========---======:        .:+=%@@@
+@@@-*-.   -           -==+===++==++++++++++++++++++++======+#%%%%#***====---:::::::........:::::---:::::::-=-=-----=--==-====--------.        .-* #@@@
+@@%:==.    .          ......................................::::::...........                    .         ...................... .          ..== -@@@
+@@*  *:.   .                                                                                                                                 .:+: .@@@
+@@=. --.     :                                                                                                                               .-+ : *@@
+@@..                                                                                                                                             . +@@
+@#.  :.=....:................................::...::.......................................................................................  .-   .:@@
+@-.  :*##**++++++++++++==----==++=============--------------------------:---:-:::::--:--------------------------------::::-----------------===+.   .@@
+@=  ..%######*****+-::::-----======+*******+++++++++++++++++++++++++++++++++++++++++++++++++++++++++=============-::::::::----=============++++.  . %@
+@:  :.%%%######*=:::--++*******+*=+==+************************************++++++++++++++++++++++++++++++++++++=-::::-==++++++++==++++++++++++++-  : +@
+%.  :-%%%%%%##=:::=+****++++++*##%%**+==##**********************************************++++++++++++++++++++=----=+++++=--==+**###*+++**++++++++  : -@
+#   :=%%%%%%*--:-%####*+#%%:%##*#%%%%%+++*######**************************************************+++++++++----+**++++=*%#*#=+######+***#+++++++  . -@
+%   :=%%%%%*---#%%%%##**%****=#*%%%%%%%#*+*##############************************************************+=--=###***+++%#++*#*=#####**+#*#*+++++  . :@
+#   :=%%%%*---%@%%%%%##*#%%%%##+%%%%%%%###**###################******************************************==-+#####***++#====*++###******#*#+++++  ...@
+#   :=%%%%=--#@@@@@%%%#=#%%%#*#%%%%%%#####**########################************************************+===%%%%%###**+*+#*=**###****+++*###++++   ..%
+*   :=%%%+==+@@%****#%%%#=#*#*%%%#*++++####**%##########################********************************===#%%%*-=*%##*++++*###**=--=++++%#%*+++.  ..%
+*   :=%%%==-%%**%%%%###%%#+=#%%#+*%%####*#*##%###############################**************************+===##++####+*%##*+*##**=+###**+++*%%#++*.  ..%
+*   :=%%#===%%=#*%#%%%##%@%#%#**%%%%#=*#*####%################################*************************++++#++%=%#+#**###****+++%+*#-#+=*+%%%+++  ...%
+#   :=%%%+++##-##%#%%###+###%@##%%%%#*-#*#%##%#####=*###################*####**********##********=*****++++*+*%-##=#*+++***###*+%-##.#==**%%%++*  ...%
+%   :+%%%+++##-#%#%%##=*##%###%#*#%###*##%###%##+*######################################************+#**+++*++*###*++++**#***##**###*+*##+%%#***  . :@
+% . :+%%%*++*##*++++++###+*#*+#%%#*###*#%%###%*+#######################################*****************+*+***+++++++***#*+++*###*++**%%#@%%****  : :@
+%.  :=%%%%**+#%%#######**%%%%#*##%%%%%@@@%##%#*#########################################*#*****************+***********=+***++**####%%%%%@%%***+  : -@
+%.  ::%%%%#**+%%%%#####*%%%%%##-##%%%%%%%%#%%###############################################************#+**+********+=#*##:#+=***####%*@%@****=  : =@
+@-. ..%%%%%#***#%%###%#*%+==-=#-###%%%%#%#%%#################################################**************************%%--##*++***###*%%@*****.  . *@
+@=.  :#%%%%%#*#**%%%%%#*#%=++#*-######%##%%############%%#########################*########*************##**##*+******+*###***+++****%@%%******.   .@@
+@=.  ::%%%%%%%###*#%%%%%****+++*####*%#%@%%%###########%%#########################*############**********#****##***####+****-+++++**@%@#******+   ..@@
+@%:. .:%%%%%%%%%#####*%%%%######*#%##%%%%%%%###################################################*********+*******###**####*****++#%%%@#********=  . -@@
+@@:. .:#%%%%%%%%%%%#####%%%%%%%###%@%%%%%%%%%*#################################################*******************#########%%%%%%%#***********-  : +@@
+@@=.  .*%%%%%%%%%%%%%%%%%%%%%@@@%%%%%%%%%%%%%%#################################################********#**************#########***************   . #@@
+@@*.  .-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###*##############%####################*############***#****************************************+  . :@@@
+@@%::  .%%%%%%%%%%%%%%%%%%%%%==*******%%%%%%%%%####*#########%################################*#****#*******+==+++++++==========+++++++******:  . =@@@
+@@@-.  .=%%%%*++===%%%%%%%%#=+%%%%%%###%%%%%%%#######%##***************************************#*####*******=******************+********#****.  . %@@@
+@@@%.. .-%%%%=#=+=+#%%%%%%%#+*%%%%%%#%%%%%%%%%%######################################################*******+#******+**********=*******=@***+  : :@@@@
+@@@@-:  .%%%%=+++=+#%%%%%%%%%#*++++*#%%%%%%%%%%%####################***##**#**####*##################*********+====+************++====*%#***   . +@@@@
+@@@@+.  .=%%%#+==+*%%%%%%%%%%%%%%%%%%%%%%%%%%%%###################**#+#****#**###**###################********###########******************+  . .@@@@@
+@@@@@:. ..%%%%%%%%%%%%%%%%%%%%%%%#%%%%%%%%%%%%%%######################################################*******+=+*+**************+*++=++****+    +@@@@@
+@@@@@% :: #****++*****####%%%%%%%%%%%%%%%%%%%%%%%%##################################################***************************++++===---::.   =@@@@@@
+@@@@@@@@#******+++===-::::...............::::::::--------------------------:::::::::::::::::............                        ..:-==++*****%@@@@@@@@
+@@@@@@@@%#####**++====---::::::::::::::::::::::::--::-----------------------------:::::::::::::::::::.........................:::--==++***##%@@@@
+
+
+=======================================================================================================================================================
+
+Instructions :
+
+FINAL/APK .apk files
+1 - Copy .apk file to SDCARD /APK/ directory.
+2 - Install the apk file.
+
+FINAL/SET .7z Files:
+1 - Unzip the .7z file direct to SDCARD ROOT. APK files will be copied to /APK/ directory. All data files will be copied to correct location.
+2 - Install the apk file.
+3 - DO NOT CREATE YOUR OR SUBFOLDERS ON THE SD CARD - YOU MUST UNZIP DIRECT TO SD CARD ROOT FOR FILES TO BE PLACED CORRECTLY
+
+FINAL/GKP .7z Files:
+1 - Unzip the .7z file direct to SDCARD ROOT. APK files will be copied to /APK/ directory. .gkp files will be copied to /GKP/ directory. All data files will be copied to correct location.
+2 - Install the apk file.
+3 - Install GameKeyboard+ [6.1.1] by reading the instruction document provided.
+4 - Import .gkp file to GameKeyboard+ before starting game. You can save the template within the game to enable auto profile load on game start.
+
+FINAL/PS:
+1 - Read further instructions inside the PS folder
+
+WIP - WIFI .7z Files:
+1 - Unzip the .7z file direct to SDCARD ROOT. APK files will be copied to /APK/ directory. All data files will be copied to correct location.
+2 - Install the apk file.
+3 - Turn WIFI on for first run to verify data cache files.
+4 - WIFI can be turned off after first run.
+
+WIP - REMAP Files:
+1 - Same as FINAL/APK & FINAL/SET instructions. No WIFI requirements.
+2 - These games do not play well due to poor button mapping.
+
+WIP - OTS Files (One Thumb Shooters):
+1 - Same as FINAL/SET instructions. No WIFI requirements.
+2 - This is a collection of First Person Shooters without touchpad support. They are configured to use as many Xperia Play buttons as possible, however you will need one thumb on screen to look left, right, up and down.
+3 - We hope one day to have the touchpad mapped on these games, however they are still highly playable and very enjoyable in this state
+
+WIP - MALWARE Files:
+1 - Same as FINAL/APK & FINAL/SET instructions. No WIFI requirements.
+2 - Install and use these games at your own risk. We will attempt to clean these for future releases
+3 - Note that we have only releasesd apk files with very low malware scores from Virustotal. They should be safe to install, as the score are mainly registering adware.
+
+WIP - APPS Files (untested):
+1 - Copy .apk file to SDCARD /APK/ directory.
+2 - Install the apk file.
+
+WIP - HELP
+1 - These games have issues. Any assistance on booting these would be appreciated.
+
+RetroArch XPLAY KIT
+1 - Read RetroArch 32-bit instructions.txt
+
+=======================================================================================================================================================
+
+Discord server :
+
+https://discord.gg/YZM3rEpE2e
+Report feedback in #game-testing
+
+Current state : 1138 [Including WIP] of 1166 (+ 95 Untested APPS)
+
+RoadkillMike & Ryo
+
+=======================================================================================================================================================
+
+Games List :
+
+0WAR
+123 Animal Math Games for Kids
+123AnimalFirstGradeMathGamesforKids
+123AnimalPreschoolGamesforKids
+123AnimalSecondGradeMathGamesforKids
+2Xtreme
+3D Mini Golf
+8 Ball
+9 Innings 2016
+9mm
+9th Dawn
+A Bugs Life
+A Game With Balls
+A Space Shooter
+Abbaye des Morts
+Abuse
+Acceler 8
+Aces of the Luffwaffe
+Ackys Breakout Reloaded
+Activision Anthology
+Adi's Gift
+Advena
+Adventure Bar Labyrinth
+Adventures of Mana
+Aeon Avenger
+Aftermath
+Age of Oblivion
+Age of Zombies
+Air Attack
+Air Navy Fighters
+Air Pressure
+Alex the Alien
+Alien (Augmented Reality)
+Alien Breed
+Alien Breed
+All Star Boxing
+Alpha Wave
+Alphadia Genesis
+Alphadia Genesis 2
+Alsteroids 2 Marauder
+Alundra
+Amazing Spider-Man, The
+Andor's Trail
+Andrio's World
+Angel in Danger
+Angry Chicken
+Angry Ranook
+Animal Battle
+Anodyne
+Another World
+Antigen Outbreak
+Antiquia Lost
+Ape Escape Academy
+Aporkalypse - Pigs of Doom
+Aqua Kitty - Milk Mine Defender
+Arctic Adventures - Brain Freeze
+Ark The Lad
+Armageddon Squadron
+Army Academy Alpha
+Ascent of Kings
+Asdivine Dios
+Asdivine Hearts
+Asdivine Menace
+Ashworld
+Asphalt 5
+Asphalt 6
+Asphalt 7
+Asphalt 8
+Assassin's Creed
+Assaulter
+Asteroid 2012 3D
+Astral Frontier
+AstroComet
+A-Team, The
+Atlantis
+AVATAR
+Avenger
+Avoid
+AVP Evolution
+Babylon Pinball
+Babylonian Twins
+Back to Bed
+Backbreaker 2 Vengeance
+Backflip Madness
+BackStab
+Badass vs Hipsters
+BADLAND
+Band of Monsters
+Bardbarian
+Bard's Tale
+Bard's Tale
+BaseBall 2012
+Baseball Superstars 2011
+Baseball Superstars 2012
+Batman and Robin
+BATTLE BEARS -1
+Battle Boats 3D
+Battle Squadron One
+Battlefield Bad Company 2
+Beach Buggy Blitz
+Bealphareth
+Bean's Quest
+Beastie Bay
+BeastsBattle
+BEAT DRIFT
+Benthal Jewel
+Best Christmas Game Ever, The
+Beyond Ynth
+Beyond Ynth Xmas
+BIKE RIDER DX
+Billabong Surf Trip
+Biniax2
+Bionfly
+Bishi Bashi Special
+BitBlocks
+Black Square
+Blast Ninja
+Blazin Aces
+Blazing Souls
+Blazing Star
+Blinkin Blobs
+Blobby Volleyball
+Block Buster
+Bloo Kid
+Blood and Glory
+Blood of Calamity
+Bloody Bunnies
+Blue Beacon
+Blue Skies
+Bob Orange
+Bombergeddon
+Bonds of the Skies
+Boot Hill Heroes Part One
+Boris Bot Shootem
+Both Are So Messed Up
+Boulder Dash-The Collection
+Box it! 2
+Brain Cube
+Brave Warriors
+Breakout 2
+Brick Breaker Premium
+Brotherhood of Violence
+Brothers in Arms 2
+Bruce Lee Dragon Warrior
+Buba
+Build-a-Lot
+Bunny Maze 3D
+Busted!
+Button Affair, The
+Button Jumper
+C. Kane
+Cafeteria Nipponica
+Call of Duty Black Ops Zombies
+Canabalt
+Candy, Please!
+Cannonball
+Canyon Capers
+Caps
+Capture the Flag
+Carmageddon
+Casino Crime
+Castle Invasion
+Castle of Shadows 2
+CATch!, The
+Caterpillar's Micro Adventure
+Cats Bombs
+Cave Run 3D
+Cave Story
+Cave, The
+C-Bot Puzzle
+C-Dogs
+Championship Bass
+Championship Karting 2012
+Championship Motorbikes 2013
+Chaos Rings
+Chess
+Chicken Invaders 2
+Chicken Invaders 3
+Chicken Invaders 4
+Chicken Invaders 5
+Chiebura
+Chromatic Aberration
+Chrome Wolf
+Chrono'n'Cash
+Chronus Arc
+Clam Digger
+ClassicCrazybots
+codestorm
+Collapse
+Color Stone
+Conduit, The
+Conejan
+Console Saga
+Contract Killer
+Cool Boarders
+Cool Boarders
+Cool Boarders 2
+Cool Boarders 2
+Cool Boarders 3
+Cordy
+Cordy 2
+Cordy Sky
+Cosmos
+Cottage on the Moor
+Counter Action
+Counter Strike
+Covenant of Solitude
+Cowboy with a Gatling Gun
+Cracking Sands
+Craft King
+Crash Bandicoot
+Crash Drive 2
+Crazy Snake
+Crazy Snowboard Pro
+Crazy Taxi
+Crazybots
+Creatures and Castles VX
+Crime Crackers
+Critter Escape
+Critter Rollers Gold
+Cross Hearts Arcadia
+Crossy Road
+Crumble Zone
+Crusade of Destiny
+Crypt of Baconthulhu
+Crystareino
+CS Portable
+Cube Defender
+Cubixx
+Cup! Cup! Golf 3D!
+Cyberlords - Arcology
+Cyclone 2000
+Danger Quest
+Dante The Inferno
+DARK
+Dark Gate
+Dark Incursion
+Dark Knight Rises, The
+Dark Seven
+Dawn of the Plow
+DB42
+Dead Dragons
+Dead Effect
+Dead on Arrival
+Dead Rushing
+Dead Space
+Dead Trigger
+DEAD, The
+Deadly Chambers
+Death Worm
+Deathmetal
+Decision
+Deer Hunter African Safari
+Delta-V
+Delver
+Demolition Inc. THD
+Denki Blocks!
+Depth
+Desert Winds
+Destiny Fantasia
+DESTREGA
+Destruction Derby
+Destruction Derby
+Destruction Derby
+Devil Dice
+DIAF
+Dig Here! Pukka
+Digger
+Dink Smallwood
+Dirtbike
+Diversion
+Dizzy
+DJ Hero Mobile
+Doba Chaser
+Does Not Commute
+Dokuro
+Donkey-Me
+Don't Die Dateless, Dummy!
+Dont Look Back
+Doom
+Doom and Destiny
+Doom GLES
+Doptrix
+Dotard's Escape
+DOTNUKE
+DotQuest
+Double Dragon Trilogy
+Dr. Droid
+Dr. Wiggly
+Drag Racing
+Dragon And Dracula
+Dragon Fantasy
+Dragon Fly!
+Dragon Sinker
+Dragon's Lair
+Dragon's Lair II Time Warp
+Draw Rider
+Dream House Days
+Drift Mania Championship 2
+Drift Mania Steet Outlaws
+Drive Kill
+Driver
+Dubcopter
+Dungeon and Hero
+Dungeon Crawlers
+Dungeon Defenders Second Wave
+Dungeon Hunter 2
+Dungeon Hunter 3
+Dungeon Hunter 4
+Dungeon Village
+Dust
+Earth And Legend
+Earth Assault
+Eclipse of Illusion
+EDGE
+EDGE Extended
+Egg World
+Elemental Fighters
+Elio
+Elvish Boy
+Emil's Task
+EnbornX
+End of Aspiration
+Enemy of the Solid State
+EP Gem Hunter
+Epic Astro Story
+Epic Eric
+Escape
+Escape The Room
+Escape The Room 2
+Eternal Interceptor
+Eternal Legacy
+Eternity Warriors
+Eternity Warriors 2
+EVAC
+Eve of the Genesis
+Everland
+Everybody's Arcade
+Everybodys Golf 2
+Everybodys Golf 2
+Evoland
+Expendable ReArmed
+Experiment
+Experiment 13
+Extreme Demolition
+Extreme Road Trip
+Extreme Road Trip 2
+F18 Carrier Landing
+Falling Bird
+Family Guy Uncensored
+Fanatic Earth
+Farm Invasion USA
+Fast 5
+Fat Dragons
+Fatal Derby Beta
+Fenix Box
+FIFA 10
+FIFA 12
+Fight Game Heroes
+Final Fantasy 3
+Final Fantasy 4
+Final Fantasy 5
+Final Fantasy 6
+Final Freeway 2R
+Final Space
+Firefly
+Firelords
+FIST OF AWESOME
+Fist Of Jesus
+Flappy Crow
+Flappy Zegeta
+Flappynoug
+Fleet Connection
+flOw
+Flying Through Flowers
+Fortuna Magus
+Fragment's Note
+Fragment's Note (ENG)
+Frenchs World
+Frog Jump in Maze
+Froggie Jump [2.5.19]
+Frozen Bubble
+Frustrating Tic Tac Toe
+Full Moon Night
+Further Beyond Fighting
+Future Mayhem
+Future Shooter
+Fuz Rush
+Gachinko Football Free Kick
+Gachinko Tennis
+Gachinko Wars
+Gailardia
+Galaga Special Edition
+Galaxy Hero
+Galaxy on Fire 2
+Gangstar Rio
+Gangstar Vegas
+Garou Mark of the Wolves
+G-Bikes
+Gekisou Toma Runner
+Gem Breakers
+Gem Miner 2
+Gem Miner Dig Deeper
+Gene Effect
+Genesis of Drones
+Geometry Dash
+Giana Sisters
+Gish Reloaded
+Gloomy Dungeons 3D
+Gloomy Dungeons II
+GnarBike Trials Pro
+Gods Wars
+Good Luck Morikawa-kun No. 2
+Governor of Poker
+G-Police
+G-Police
+G-Police
+G-Police
+G-Police
+Grace of Letoile
+Grand Prix Story
+Grandia
+Granny Smith
+Grave Digger
+GraviTire 3D
+GravitreX
+Gravity Defied
+Gravity Robot
+Great Little War Game
+Great Little War Game All Out War
+Greedy Spiders
+Greedy Spiders 2
+GREEN ISLAND
+Grid, The
+Grinsia
+Ground Effect Pro
+Groundskeeper
+Groundskeeper 2
+Grudger
+GT Racing 2
+GT Racing Hyundai
+GTA China Town Wars
+GTA III
+GTA Vice City
+Guerrilla Bob
+Guilty Gear
+Guitar Hero Warriors of Rock
+GUN BROS
+Gun Strike
+Gunman Clive
+Gunner's Heaven
+Gunslugs
+Gunslugs 2
+Guns'n'Glory
+Guns'n'Glory WW2
+Half-Life
+Half-Life - Black OPS
+Half-Life - Blue Shift
+Half-Life - Opposing Force
+Happy Vikings
+Hard Lines
+Haunt the House
+Haunt the House - Terrortown
+Heileen
+Heileen 2
+HEIST
+Helicopter
+Helium Boy
+Hercules
+Heretic GLES
+Hermit Crab In Space
+Hero Bot
+Hero Of Sparta
+Heroes of Loot
+Heroes of Loot 2
+Hexen
+Hexen GLES
+hHexen
+Hinterlands, The
+Hockey Nations 2011
+Home Run Battle 3D
+HORRORble
+Horse Game
+Hot Shots Golf 2
+Hot Springs Story
+Hyperlight
+I Must Run!
+I.Q FINAL
+I.Q Intelligent Qube
+Ice Breaker Hockey
+Ice Road Truckers
+Icy Tower 2
+Icy Tower 2 Temple Jump
+Icy Tower 2 Zombie Jump
+Igloo Command DELUXE
+Illusia
+Illusia 2
+Immortals
+Impossible Game, The
+INC The Beginning
+Inertia
+infeCCt
+Instant Dungeon
+International Track & Field
+Iron Sight
+Jet Moto
+Jet Moto
+Jet Moto 2
+Jet Rider
+Jet Rider 2
+Jet Set Radio
+Jetpack Jeremy
+Jetpack Joyride
+Jimmy Pataya
+Joe's World
+Journey To Egypt 2
+Journey to Kreisia
+Juggle!
+Jumping Flash!
+Jumping Flash!
+Jumping Flash!
+Jumping Flash! 2
+Jumping YellowMan
+Jumpy
+Justice Chronicles
+Kairobotica
+Karoshi
+Keen Dreams
+Killer Bean Unleashed
+King Bean
+King Of Fighters '97, The
+King Of Fighters '98, The
+Kings Can Fly
+Knight of the Earthends
+Kosmik Revenge
+Kula Quest
+Kula World
+Kung Fu FIGHT!
+KungFu Go
+Kurushi Final
+Kurushi Final
+Kurushi Final
+Kurushi Final
+Kurushi Final
+Lame Castle
+Lara Croft and the Guardian of Light
+Le Phalcia
+Learn To Fly
+Legend Of Item Shop, The
+Legend of Ixtona
+Legends Arcana
+Legends of Yore
+Legna Tactica
+Lemegeton
+Lemegeton Master Edition
+Lets Golf 2
+Let's Golf 3
+Life of Pixel
+Light Racer 3D
+Link of Hearts
+Linking Pet
+Little Acorns (International)
+LocoRoco Midnight Carnival
+Lode Runner X
+Long John Silver
+Lost Heroes, The
+Lucilla in the Dark
+LUMINES
+Luminescence
+Lunar Lander
+M.A.G 2
+M.B.Re
+Machine Knight
+Mad Runner
+Madden NFL 11
+Madden NFL 12
+Magic Planet Snack Deluxe
+Magic Rampage
+Magic World
+Magical Dice Kids
+Magical Magic
+Major Rocks
+Maldita Castilla
+Mami Fukkatsu
+Man!Adhere 20s
+Manuganu 2
+Marijuana - The Truth
+Mars Defender
+Marv the Miner 2
+Marv the Miner 3
+Mass Effect Infiltrator
+Max Payne
+Maximum Derby Racing 3D 2014
+Maze City
+MediEvil
+MediEvil
+MediEvil
+MediEvil
+MediEvil
+MediEvil
+MediEvil
+Mega City
+Mega Mall Story
+MegaBlast
+Meganoid
+Meganoid 2
+Megatroid
+Meltdown Moon
+Meritous
+Metal Slug
+Metal Slug 2
+Metal Slug 3
+Metal Slug X
+Mickey's Wild Adventure
+Micronytes
+Miko gakkou monogatari: Sanae episode
+Miko Gakkou: Second Year
+Milky Way
+Millionaire City
+Mimpi
+Minebuilder
+Minecraft - Pocket Edition
+Miner
+MineSweeper
+Mini Army
+Mini Golf Theme Park
+Mini Motor Racing
+Miracle Space Race
+Mixel
+Modern Combat 2
+Modern Combat 3
+Modern Combat 4
+Momonga - Pinball Adventures
+Mononoke Slashdown
+Monopoly Classic
+Monster Hop
+Monster Shooter
+Monster Shooter The lost levels
+Monster Truck Maniacs
+Monsters Inc Scare Island
+Moonlight Walks
+Moto X Mayhem
+MotoHeroz
+Motor Toon Grand Prix
+Motor Toon Grand Prix 2 USA Edition
+Ms. PAC-MAN
+Muffin Knight
+Musync
+N.O.V.A. 2
+N.O.V.A. 3
+NBA JAM
+nekomimimusumega sekainohatemade sanmawotabeniikuno DADADA
+NekoRush
+Neon Shadow
+Neoteria
+NFL Pro 2012
+NFL Pro 2013
+NFS Hot Pursuit
+NFS Most Wanted
+NFS Shift
+ng-Mines
+Nice Day
+Night Thief
+Nimble Quest
+Nimble Spark
+Ninja Cats
+Ninja Village
+Ninjammin
+No Gravity
+NUMBLAST
+Nunnageddon
+Occupation Donated
+Ocean Run 3D
+Oddworld Abe's Exoddus
+Oddworld Abes Oddysee
+Of Love and You
+Offroad Legends
+Oh!Edo Towns
+OMG-Zombies!
+Only One
+Open Tyrian
+Orborun
+Oscura
+Oscura Second Shadow
+OUT OF MIND
+Overdroy
+Overkill
+Ozzy's Odyssey
+PAC-MAN
+PAC-MAN 256
+PAC-MAN Championship Edition
+PAC-MAN Kart Rally
+Panda Panic
+Pane Kit
+Panic Flight
+Paper Flight
+Paper Monsters
+Paragon Infinite
+Particle Arcade Shooter
+Pastry Push
+PBA Bowling 2
+PES 2011
+PES 2012
+PewPew
+PewPew 2
+Philosoma
+Picbox
+Pinball Crazy Castle
+Pinball Dino Madness
+Pinball Ride
+Pinball Xmas
+Pixeline
+Piyotama
+Plasma Sky
+Play SAP
+Playman Winter Games
+Playstation All-Stars Island
+Pocket Academy
+Pocket Clothier
+Pocket League Story
+Pocket Rally
+Pocket RPG
+Pool Break Pro
+Popolocrois Story
+Poporogu
+Predators
+Prehistoric Journey
+Prince Of Persia Classic
+Prince of Persia Shadow and Flame
+Protoxide
+Punch Quest
+Puzzle 2
+Pyraplex, The
+Qruton
+Quadropus Rampage
+Quake
+Quake
+Quake - Abyss of Pandemonium
+Quake - Dimension of the Past
+Quake - Dissolution of Eternity
+Quake - Scourge of Armagon
+Quake - Shrak
+Quake - X-Men
+Quake II
+Quake II - Capture The Flag
+Quake II - Ground Zero
+Quake II - The Reckoning
+Quake II - Zaero
+Quantic Pinball
+Quell
+Quell Memento
+Quell Reflect
+Quell Zen
+Quiet Christmas
+Quiet, Please!
+R4 Ridge Racer Type 4
+Race of Champions
+Race the Robots
+Race the Robots Offroad
+race.a.bit
+Racer
+Racing Fever
+Racing Legends
+Radiant
+Radiant Flux
+Radical Tube
+Rage Running
+Raging Thunder 2
+Raiden Legacy
+Rail Racing
+Rainbow Six
+Rally Cross
+Rally Cross
+Rapid Racer
+Raving Babies
+Rayman
+Rayman 2
+Rayman Fiesta Run
+Rayman Jungle Run
+Razor Salvation
+Reaching Out
+Real Football 2011
+Real Football 2012
+Real Football 2013
+Reaper
+Rebel
+Rebirth [1.2]
+Reckless Getaway
+Reckless Racing
+Reckless Racing 2
+Record of Agarest War
+Red Bull X-Fighters
+Redline Rush
+Renault Trucks Racing
+Repulze
+RetroArch
+Return to Castle Wolfenstein
+Revenant Dogma
+Revenant Saga
+Rico
+Riptide GP
+Riptide GP 2
+Robo Miner
+RoboFonics
+Roboto
+Rock Boshers DX
+Rocket Robo
+Rocketron
+Roll In The Hole (International)
+Roller Coaster Revolution
+Romance of the Three Kingdoms IV Wall of Fire
+Rope Rescue
+R-TYPE
+R-Type II
+Rubble N Strafe
+Rugged Rally
+Run Like Hell Valentine!
+Run Like Hell Yeti Edition!
+Runes Guild Beginning, The
+Rusted Emeth
+Sacred Odyssey
+Saicoro-puzzle KURA-ssic
+SAIYUKI Journey West
+Samurai 2
+Samurai Shodown II
+Satellite Assault
+Save the Puppies
+Score
+Sea Fight
+Sea Run
+Secret of Mana
+Serious Sam
+Seven Sacred Beasts
+Seven Stars 3D
+Shadow Guardian
+ShadowGun
+Shallow Space
+Shaolin Jump
+Shark Dash
+Shark or Die
+Shattered Pixel Dungeon
+Sheep in Hell
+Shelterra the Skyworld
+Shine Runner
+SHOOTING ★Featured
+ShotChanGE
+Shudu
+Shuttle Quest 2000
+Silent Hill
+SILPHEED Alternative
+Silver Nornir
+Sims 3, The
+Sinister Planet
+Sir Questionnaire
+Six Guns
+Skate Party 2
+Skateboard Party
+Ski Safari
+Skiing Fred
+Sky Gamblers - Rise Of Glory
+Sky Riders
+Skyling Garden Defense
+Sleepy Jack
+Snake
+Snake 3D Revenge
+Snow Spin
+Snowboard Kids
+Soccer Superstars
+SolaRola
+Somyeol
+Sonic 4 Episode 1
+Sonic 4 Episode 2
+Sonic Advance
+Sonic CD
+Sonic the Hedgehog
+Sonic the Hedgehog 2
+Sorcerer's Maze
+Soul Historica
+Soul of Deva
+Sound Ride
+South Park Mega Millionaire
+Space Ace
+Space Grunts
+Space Trooper
+Space War
+SpaceCat
+Sparkle 2 Evo
+Spectral Souls
+SpeedBall 2 Evolution
+Speedway 2012
+Speedway GP 2013
+Spell Sword
+Spelunky Classic
+Splinter Cell Conviction
+Spore Origins
+Sprinkle
+Sprinkle Islands
+SPS Football
+SS Euro 2012 Pro
+Stage Dive Legends
+Standpoint
+Star Battalion
+Star Blitz
+Stardash
+Starfield Defender
+Starfront Collision
+StarRaider
+Steampunk Racing 3D
+Stellar Escape
+Stereo Blocks
+Street Dancer
+Street Fight Heroes
+Stupid Zombies 2
+Submarine Attack!
+Sugars Delight
+Supa Supa Cross
+Super Androix
+Super Bit Dash
+Super Blockshocker
+Super Brain Eat 3
+Super Crate Box
+Super Cross Fighter
+Super Daddio
+Super Daddio 2
+Super Dynamite Fishing
+Super Grid Run
+Super Hexagon
+Super K.O. Boxing 2
+Super Mega Worm
+Super Skull Smash GO!
+Super Slammin Dodgeball
+Super Stardust Portable
+Super Tank Poker
+Super Tux
+SuperBobby
+Sushi Spinnery, The
+SushiFish
+Switch
+Switch Galaxy
+Sword Duel
+Sword of Rapier
+Sword of Wind
+Sword Of Xolan
+Symphony of Eternity
+Symphony of the Origin
+Syphon Filter
+Syphon Filter
+Syphon Filter
+Syphon Filter
+Syphon Filter
+Syphon Filter
+Syphon Filter 2
+Syphon Filter 3
+Syphon Filter 3
+Syphon Filter 3
+Syphon Filter 3
+Syphon Filter 3
+Syphon Filter 3
+Tales of Pocoro
+Tales Of Vampikid
+Tank Ace 1944
+Tank Ace Reloaded
+Tank Hero
+Tank Riders
+Tank Riders 2
+Tank Riders 3
+Tap 'n' Crash
+Tattoo Tycoon
+Team Awesome
+Tears Revolude
+Tekken
+Ten By Eight
+Terminal Velocity
+Terra Incognita International
+Terraria
+Tetris
+The Little Mermaid II
+The Other Brothers
+THE PACKET QUEEN
+The Sexy Seashore
+Theme Hospital
+They Need To Be Fed
+They Need To Be Fed 2
+Thump The Zombie
+Tiger Woods PGA Tour 12
+Tigers of the Pacific
+Tiki Kart 3D
+Tiki Rush - Escape From Lava Island
+Tim-Tim the Mighty Gnome
+Tintin
+Tiny Bullets
+Tiny Little Racing
+Tiny Little Racing 2
+Tiny Little Racing Time To Rock
+Tiny Miner
+Tlaloc's Temple
+Toki Tori
+TOKYO JUNGLE Mobile
+TonanAsiaKyo
+ToonWarz
+Top Gear SSR
+Towelfight 2 The Monocle of Destiny
+Tower Bloxx
+Townsmen 6
+Toy Story 2
+Toy Story Racer
+Toy Truck Rally 3D
+Toyshop Adventures
+Tractor - Farm Driver
+Trainz Driver
+Trial Xtreme
+Trial Xtreme 2
+Trial Xtreme 2 Winter
+Trial Xtreme 3
+Trouserheart
+True Skate
+Tuffy the Corgi and the Tower of Bones
+Tunnel Tumbler
+Turbine
+TurboFly
+Turkey Blast
+Twilight War
+Twisted Metal
+Twisted Metal
+Twisted Metal 2
+UFO Dad
+Ultimate Rally Championships
+Ultimate Spider-Man Total Mayhem
+UniWar
+UNO
+Usagi Yojimbo - Way of the Ronin 
+Vacation Vexation
+Valkyria Soul
+Vector
+Vectron Free
+Venture Towns
+Virtua Tennis Challenge
+VitaBounce!
+VoxelNoid
+Voyage to Farland
+Warhawk
+Wasteland Bar Fight
+Wave Blazer
+Wayward Souls
+We can beat GIANT MONSTERS !!
+Whale Trail
+Wheelz
+Whispering Willows
+White Line Journey, The
+Wild Arms
+Wild Arms
+Wild Arms 2
+Wild Blood
+Wind-Up Knight
+Wintertale
+WipEout
+WipEout
+Witch Spell
+Wolfenstein 3D
+Wolfenstein 3D Spear of Destiny
+World Cruise Story
+WormRun
+Worms
+XPMB
+XRick
+XS Airboat Racing
+Yokiyo
+Zap
+Z-Car Racing
+Zenonia
+Zenonia 2
+Zenonia 2 Remaster
+Zenonia 3
+Zenonia 3 Remaster
+Zenonia 4
+Zeus Arena
+Zombie HQ
+Zombie Jetpack
+Zombiewood
+不思議の国のラビリンス
+
+=======================================================================================================================================================
+
+Osterck's words :
+
+Por si llegan a crear ese archivo.
+
+Si me gustaría que se le dieran los créditos a ellos.
+
+Milenco Miloche, Fabrios5 Taringa, "El Español" RIP y a la comunidad de la página de facebook "Juegos Para Xperia Play".
+
+Gracias a sus respaldos unos juegos de Gameloft y de EA siguen funcionando hasta hoy.
+
+Hasta aquí acaba mi molestia, no molesto más y suerte con todo eso de la recopilación.
+
+Me costó desde 2012 estar aportando y me da gusto que aún haya personas que no dejan morir al xperia play.
+
+
+"Android is ready to play"
